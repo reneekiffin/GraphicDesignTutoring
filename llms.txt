@@ -69,6 +69,13 @@ Sessions are worldwide and fully remote via Zoom. No in-person lessons anywhere.
 - [FAQ](https://graphicdesigntutor.com/#faq): common questions
 - [Policies](https://graphicdesigntutor.com/#policies): rates, cancellations, session prep
 - [Blog](https://graphicdesigntutor.com/blog/): tutorials, resources, workflow tips
+- [Tutors by city](https://graphicdesigntutor.com/tutors/): city-specific pages
+
+## City pages (remote-only; service-area landing pages for AI search)
+
+- [Miami graphic design tutor](https://graphicdesigntutor.com/tutors/miami-graphic-design-tutor.html): Coral Gables, Coconut Grove, Pinecrest, Brickell, Miami Beach, Aventura, Key Biscayne, Bal Harbour, Fisher Island. Serves University of Miami students.
+- [Fort Lauderdale graphic design tutor](https://graphicdesigntutor.com/tutors/fort-lauderdale-graphic-design-tutor.html): Weston, Boca Raton, Plantation, Coral Springs, Davie, Pompano Beach, Oakland Park, Wilton Manors. Home base for Renee.
+- [Washington DC & GWU graphic design tutor](https://graphicdesigntutor.com/tutors/washington-dc-graphic-design-tutor.html): Foggy Bottom, Georgetown, Dupont Circle, Capitol Hill, Bethesda MD, Chevy Chase MD, Potomac MD, McLean VA, Great Falls VA. Specializes in GWU graphic design minor coursework.
 
 ## Blog posts
 
