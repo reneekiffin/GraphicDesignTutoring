@@ -138,16 +138,27 @@
 
   <header class="site-header" role="banner">
     <div class="container nav-inner">
-      <a href="../" class="brand" aria-label="Renee Kiffin home">
+      <a href="../index.html" class="brand" aria-label="Renee Kiffin home">
         <span class="brand-mark">RK</span>
-        <span class="brand-name">Renee Kiffin</span>
+        <span class="brand-name">Renee Kiffin <span class="brand-sub">Tutoring</span></span>
       </a>
-      <nav class="main-nav" aria-label="Primary">
-        <a href="../#subjects">Subjects</a>
-        <a href="../#who">Who I Teach</a>
-        <a href="../#about">About</a>
-        <a href="../blog/">Blog</a>
-        <a class="btn btn-primary btn-sm" href="#book">Book</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../index.html#subjects">Subjects</a></li>
+          <li><a href="../index.html#who">Who I Teach</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#faq">FAQ</a></li>
+          <li><a href="../index.html#policies">Policies</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a class="nav-cta" href="#book">Book</a></li>
+        </ul>
       </nav>
     </div>
   </header>

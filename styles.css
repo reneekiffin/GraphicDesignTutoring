@@ -73,6 +73,9 @@ body {
   line-height: 1.6;
   color: var(--color-text);
   background: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
@@ -1221,3 +1224,7 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 16px); }
   font-size: 1.0625rem;
   line-height: 1.55;
 }
+
+/* ===== 12. STICKY FOOTER ===== */
+main { flex: 1 0 auto; }
+.site-footer { flex-shrink: 0; }
