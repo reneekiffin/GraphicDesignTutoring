@@ -1,79 +1,91 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://YOUR-DOMAIN.com/</loc>
-    <lastmod>2026-04-29</lastmod>
+    <loc>https://graphicdesigntutor.com/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/#subjects</loc>
+    <loc>https://graphicdesigntutor.com/llms.txt</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://graphicdesigntutor.com/llms-full.txt</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://graphicdesigntutor.com/#subjects</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/#who</loc>
+    <loc>https://graphicdesigntutor.com/#who</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/#about</loc>
+    <loc>https://graphicdesigntutor.com/#about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/#faq</loc>
+    <loc>https://graphicdesigntutor.com/#faq</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/#policies</loc>
+    <loc>https://graphicdesigntutor.com/#policies</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/#book</loc>
+    <loc>https://graphicdesigntutor.com/#book</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog/</loc>
+    <loc>https://graphicdesigntutor.com/blog/</loc>
     <lastmod>2026-04-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog/where-to-find-free-mockups.html</loc>
+    <loc>https://graphicdesigntutor.com/blog/where-to-find-free-mockups.html</loc>
     <lastmod>2026-03-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog/where-to-find-free-images.html</loc>
+    <loc>https://graphicdesigntutor.com/blog/where-to-find-free-images.html</loc>
     <lastmod>2026-04-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog/file-organization-for-design-students.html</loc>
+    <loc>https://graphicdesigntutor.com/blog/file-organization-for-design-students.html</loc>
     <lastmod>2026-04-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog/squarespace-portfolio-in-5-steps.html</loc>
+    <loc>https://graphicdesigntutor.com/blog/squarespace-portfolio-in-5-steps.html</loc>
     <lastmod>2026-05-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog/alignment-and-negative-space.html</loc>
+    <loc>https://graphicdesigntutor.com/blog/alignment-and-negative-space.html</loc>
     <lastmod>2026-05-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/blog/where-to-buy-domains-and-host-your-site.html</loc>
+    <loc>https://graphicdesigntutor.com/blog/where-to-buy-domains-and-host-your-site.html</loc>
     <lastmod>2026-05-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

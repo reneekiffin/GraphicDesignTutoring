@@ -129,9 +129,9 @@ That's it. No build step, no database. Save, refresh, you're live.
 
 ---
 
-## Replace `YOUR-DOMAIN.com` before launching
+## Replace `graphicdesigntutor.com` before launching
 
-Before you go live, find-and-replace `YOUR-DOMAIN.com` with the real domain (e.g. `tutoring.reneekiffin.com`). It appears in:
+Before you go live, find-and-replace `graphicdesigntutor.com` with the real domain (e.g. `tutoring.reneekiffin.com`). It appears in:
 
 - **`index.html`** — `<link rel="canonical">`, `og:url`, `og:image`, `twitter:image`, and inside all three JSON-LD blocks (look for `"url"`, `"image"`, etc.)
 - **`blog/index.html`** and every post in `blog/` — same set of meta and JSON-LD fields
